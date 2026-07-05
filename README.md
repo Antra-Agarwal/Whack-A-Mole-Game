@@ -103,7 +103,7 @@ The repository also includes:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Whack-A-Mole-Game.git
+git clone https://github.com/Antra-Agarwal/Whack-A-Mole-Game.git
 ```
 
 ### 2. Open the project
