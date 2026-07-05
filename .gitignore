@@ -1,0 +1,26 @@
+# Compiled Java files
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Build folders
+out/
+bin/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Game data
+scores.dat
